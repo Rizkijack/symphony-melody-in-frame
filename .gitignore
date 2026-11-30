@@ -1,0 +1,5 @@
+makefun-keypair.json
+*.jwk.json
+.env
+credentials
+out/
